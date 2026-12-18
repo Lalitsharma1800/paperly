@@ -1,0 +1,6 @@
+const fs=require('node:fs')
+process.chdir(__dirname)
+for(const f of ['index.html','paperly.css','paperly.js','logo.png','vendor']) fs.cpSync('src/'+f,'dist/'+f,{recursive:true})
+console.log('Ready to publish dist/')
+const logo=fs.readFileSync('src/logo.png').toString('base64')
+fs.writeFileSync('dist/paperly.js',fs.readFileSync('src/paperly.js','utf8').replace("logo.src='./logo.png'","logo.src='data:image/png;base64,"+logo+"'"))

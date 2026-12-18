@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><link rel="icon" href="./logo.png"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paperly • Question paper editor</title>
+<link rel="stylesheet" href="./paperly.css"></head><body>
+<header><svg viewBox="0 0 36 40"><path fill="currentColor" stroke="none" d="M4 5Q4 1 8 1H23L33 11V34Q33 38 29 38H8Q4 38 4 34Z"/><path stroke="white" d="M11 13H19M11 20H26M11 27H22M23 3V11H31"/></svg><strong>Paperly</strong><div class=grow></div><div id=save class=flex></div><button onclick="modal.showModal()" id=fresh>New paper</button><button id=mobile onclick="toggle()">Preview</button><button class=primary id=download onclick="exportPDF()">Download PDF</button></header>
+<main><article><h2 id=heading>Paper details</h2><div class=grid id=fields></div><hr><h2 id=sections>Question sections <span class=grow></span><small id=total></small></h2><p id=warning></p><div id=list></div></article>
+<aside><div class=bar id=toolbar>Live preview <small id=pagesCount></small><span class=grow></span><div class=flex><button title="Zoom out" onclick="zoom(-10)">−</button><button title="Fit width" id=percent onclick="scale=100;fit()">100%</button><button title="Zoom in" onclick="zoom(10)">+</button></div><button class=plain id=expand title="Toggle full preview" onclick="toggle()"></button></div><div id=pages></div></aside></main>
+<dialog id=modal><h2>Start a new paper?</h2><p>This replaces the current draft. School and exam details are kept. Download your PDF first if you need a copy.</p><div class=flex><button onclick="modal.close()">Cancel</button><button class=primary onclick="resetPaper()">Start blank paper</button></div></dialog>
+
+<dialog id="mathBox"><h2>Insert equation</h2>
+<label>Equation (LaTeX)<textarea id="formula" maxlength="500" placeholder="Example: x^2 + y^2 = 25"></textarea></label>
+<div class="tools" id="templates"></div>
+<div id="fractionFields" class="grid" hidden style="display:none;margin-top:12px"><label>Numerator<input id="topValue" value="1"></label><label>Denominator<input id="bottomValue" value="2"></label></div>
+<div id="formulaView"></div>
+<div class="flex"><span class="grow"></span><button onclick="mathBox.close()">Cancel</button><button id="applyMath" class="primary">Insert equation</button></div></dialog>
+<input hidden type="file" id="picker" accept="image/png,image/jpeg,image/webp">
+<script>window.MathJax={startup:{typeset:false},svg:{fontCache:'none'},tex:{packages:['base','ams','newcommand','noundefined'],maxBuffer:2000}}</script>
+<script src="./vendor/tex-svg.js"></script>
+<script src="./vendor/jspdf.umd.min.js"></script>
+<script src="./paperly.js"></script></body></html>
+
+
+

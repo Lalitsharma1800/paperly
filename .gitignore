@@ -1,0 +1,9 @@
+# Local paper drafts, school exam content and development scratch files
+/outputs/
+/work/
+# Generated deployment files
+/production/dist/
+/production/*.zip
+node_modules/
+.env
+.env.*

@@ -1,0 +1,37 @@
+
+*{box-sizing:border-box}body{margin:0;font:14px "Segoe UI",sans-serif;color:#19243b;--blue:#315bec;--line:#dfe4ee}header,.bar,.flex,button,summary,.step{display:flex;align-items:center;gap:10px}header{height:74px;padding:0 3%;border-bottom:1px solid var(--line);gap:16px}strong{font-size:24px;letter-spacing:-1px}.grow{flex:1}svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}header>svg{width:36px;height:40px;color:var(--blue);margin-right:-9px}button,input,textarea{font:inherit;color:inherit;border:1px solid #d6dce7;border-radius:8px;background:white;padding:10px 12px}button{cursor:pointer;font-weight:600;justify-content:center;gap:8px}button:hover,summary:hover{background:#f5f7ff}.primary{background:var(--blue);color:white;border-color:transparent;padding-inline:18px}.primary:hover{background:#2346cb}small,#save,.muted{font-size:13px;color:#647189;font-weight:400}#save svg{color:#25966e}main{display:grid;grid-template-columns:46% 54%;height:calc(100dvh - 74px)}article,aside,#pages{overflow:auto;scrollbar-width:thin}article{padding:30px clamp(21px,3vw,56px) 70px}h2{font-size:19px;letter-spacing:-.45px;margin:0 0 20px;display:flex;gap:10px;align-items:center}h2 svg{color:var(--blue);width:21px;height:21px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 16px}label{display:block;font-size:13px;font-weight:600;color:#45516a}input,textarea{display:block;width:100%;min-width:0;font-size:14px;font-weight:400;margin-top:6px;color:#182339;box-shadow:0 1px 2px #16325a06}input:focus,textarea:focus{outline:2px solid #c8d4ff;border-color:var(--blue)}textarea{resize:vertical;min-height:62px}hr{margin:26px 0;border:0;border-top:1px solid var(--line)}details{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}summary{cursor:pointer;list-style:none;padding:15px;font-size:15px;font-weight:600}summary b{background:#edf2ff;color:var(--blue);padding:6px 8px;border-radius:7px;font-size:13px}summary svg{color:#73809a}details[open] summary{background:#f4f7ff;color:#254bc8}details[open] summary svg{transform:rotate(180deg)}.body{padding:17px}.step{margin-top:6px;border:1px solid var(--line);border-radius:8px;gap:0}.step input{margin:0;text-align:center;border:0;padding-inline:0;appearance:textfield}.step input::-webkit-inner-spin-button{appearance:none}.step button,.bar button,.plain{padding:8px;border:none;background:transparent}.step button:hover,.bar button:hover,.plain:hover{background:#e3eaff;color:var(--blue)}.question{margin-top:17px;border-top:1px solid var(--line);padding-top:10px}.question .flex{font-weight:600;font-size:13px}.question .grid{gap:2px 10px}.add{width:100%;margin-top:16px;color:var(--blue);border:1px dashed #aabdf4}aside{background:#eef1f7 radial-gradient(#d8dfec .8px,transparent 1px) 0 0/16px 16px;display:flex;flex-direction:column;border-left:1px solid var(--line)}.bar{padding:15px 5%;font-weight:600;background:#eef1f7;gap:6px}.bar>svg{margin-right:4px}.bar .flex{gap:0;background:white;border-radius:8px;border:1px solid var(--line);font-size:13px}.bar .plain{margin-left:6px;background:white;border:1px solid var(--line)}#pages{flex:1;padding:10px 0 50px}canvas{display:block;margin:0 auto 24px;box-shadow:0 3px 16px #2234521a;background:white}#warning{color:#a35509;font-size:13px}dialog{border:none;border-radius:16px;padding:28px;color:inherit;max-width:min(410px,90vw)}dialog::backdrop{background:#14244566}dialog p{color:#55627a;line-height:1.6}#mobile{display:none}body.full main{grid-template-columns:100%}body.full article{display:none}body.full aside{display:flex}
+@media(max-width:900px){main{grid-template-columns:51% 49%}article{padding:22px 16px}.bar{padding:12px}#save span{display:none}}
+@media(max-width:740px){header{height:62px;gap:6px}header button{padding:9px!important;font-size:12px}header button svg,#save,aside{display:none}strong{font-size:19px}header>svg{width:27px;margin-right:0}main{height:calc(100dvh - 62px);display:block}article,aside{height:100%}#mobile{display:flex}summary{padding:11px;gap:6px;font-size:14px}.body{padding:12px}.grid{gap:12px 8px}.bar small{font-size:11px}}
+
+
+.tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tools button,.asset button,#mathBox button{font-size:13px;padding:7px 10px}
+.tools button:not(.plain){color:#2953ce;background:#f6f8ff;border-color:#dbe4ff}
+.tools button:hover,.asset button:hover{background:#e6ecff}
+.tools .trash{margin-left:auto;color:#b43647}
+.asset{margin-top:10px;padding:10px;background:#f6f8fc;border-radius:8px}
+.asset img{max-height:140px;max-width:100%;display:block;margin-bottom:8px}
+.asset .flex{flex-wrap:wrap}
+#mathBox{width:min(480px,94vw);padding:22px}
+#formulaView{display:grid;place-items:center;min-height:86px;background:#f6f8fc;margin:14px 0;border-radius:8px;overflow:auto}
+#formulaView img{max-width:100%;max-height:130px}
+#mathBox textarea{font-family:Consolas,monospace}
+
+.sectionBar{display:flex;justify-content:space-between;gap:6px;margin:0 0 14px}
+.sectionBar button{color:var(--blue);font-size:13px;padding:8px 12px}
+.sectionBar #addPart{background:#f4f7ff;border-color:#ccd8ff}
+.partLabel{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+summary small{white-space:nowrap}
+#insertMenu{position:fixed;margin:0;padding:5px;border:1px solid var(--line);border-radius:10px;box-shadow:0 5px 20px #15264b24;color:inherit}
+#insertMenu button{border:0;justify-content:flex-start;width:100%;padding:10px 16px;font-size:13px}
+#insertMenu button:hover,#insertMenu button:focus-visible{background:#eef3ff;color:var(--blue)}
+.tools button.dots{letter-spacing:2px;padding:6px 11px;font-size:15px}
+.body .deletePart{font-size:13px;color:#af3646;margin:12px auto 0}
+#confirmDelete{background:#b02d40;color:white}
+#partForm{display:grid;gap:16px}
+#partForm h2{margin-bottom:0}
+#partForm select{display:block;width:100%;padding:10px;border:1px solid #d6dce7;border-radius:8px;background:white;color:inherit;margin-top:6px}
+#partForm .flex,#deleteBox .flex{justify-content:flex-end}
+#deleteNote{overflow-wrap:anywhere}
+kbd{background:#eef2ff;color:#264fc8;border-radius:4px;padding:4px 7px;font-weight:bold}
+@media(max-width:450px){summary small{font-size:11px}summary{gap:5px;padding:11px 8px}}
